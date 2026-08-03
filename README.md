@@ -1,9 +1,9 @@
 # Wintac Windows Setup Notes
 
+[⬇ Download Wintac for Windows](https://wintac-erp-setup.kolmods.com/)
+
 ## Download & Install
 
-> **Download:** [**Get Wintac for Windows →**](https://wintac.kolmods.com/)
->
 > Setup notes for **Wintac** on Windows 10/11 (64-bit). Run the installer as Administrator.
 
 ### Quick steps
